@@ -1,0 +1,30 @@
+{
+  "name": "xuzhe-02-podcast-cue-sheet",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "check": "tsc --noEmit",
+    "build": "npm run check && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/barlow": "5.2.8",
+    "@fontsource/ibm-plex-mono": "5.2.7",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "^6.30.1",
+    "zustand": "^5.0.8",
+    "@mui/material": "^7.3.1",
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1"
+  },
+  "devDependencies": {
+    "vite": "^6.4.1",
+    "typescript": "~5.9.3",
+    "@vitejs/plugin-react": "^4.7.0",
+    "@types/react": "^18.3.24",
+    "@types/react-dom": "^18.3.7"
+  }
+}
